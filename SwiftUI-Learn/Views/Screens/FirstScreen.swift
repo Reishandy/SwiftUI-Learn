@@ -7,15 +7,17 @@
 
 import SwiftUI
 
-struct MainScreen: View {
+struct FirstScreen: View {
     var body: some View {
         VStack {
             Image(systemName: "globe")
                 .imageScale(.large)
                 .foregroundStyle(.tint)
+            
             Text("Hello, I'm Rei!")
                 .padding(10)
                 .background(Color.accentColor, in: RoundedRectangle(cornerRadius: 8))
+            
             Text("And this will be my first SwiftUI app!")
         }
         .padding()
@@ -76,7 +78,7 @@ struct Forecast: View {
 }
 
 #Preview {
-    MainScreen()
+    FirstScreen()
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Gradient(colors: gradientColors))
 }
