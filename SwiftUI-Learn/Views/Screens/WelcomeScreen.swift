@@ -26,11 +26,12 @@ struct WelcomeScreen: View {
                 .font(.title)
                 .fontWeight(.semibold)
                 .padding(.top, 4)
+                .foregroundStyle(.white)
             
             Text("Description Text")
                 .font(.title2)
                 .fontWeight(.medium)
-                .foregroundStyle(.secondary)
+                .foregroundStyle(.white)
         }
         .padding()
     }
@@ -38,4 +39,6 @@ struct WelcomeScreen: View {
 
 #Preview {
     WelcomeScreen()
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(Gradient(colors: gradientColors))
 }

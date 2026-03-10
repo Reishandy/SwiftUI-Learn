@@ -15,6 +15,7 @@ struct FeaturesScreen: View {
                 .fontWeight(.semibold)
                 .padding(.bottom)
                 .padding(.top, 24)
+                .foregroundStyle(.white)
             
             FeatureCardView(
                 iconName: "person.2.crop.square.stack.fill",

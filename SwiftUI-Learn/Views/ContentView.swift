@@ -19,9 +19,9 @@ struct ContentView: View {
             FeaturesScreen()
             FirstScreen()
             DiceScreen()
+            PickAPalScreen()
         }
         .background(Gradient(colors: gradientColors))
-        .foregroundStyle(.white)
         .tabViewStyle(.page)
     }
 }
