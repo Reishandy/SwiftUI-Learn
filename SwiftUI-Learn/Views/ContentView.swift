@@ -17,7 +17,8 @@ struct ContentView: View {
         TabView {
             WelcomeScreen()
             FeaturesScreen()
-            MainScreen()
+            FirstScreen()
+            DiceScreen()
         }
         .background(Gradient(colors: gradientColors))
         .foregroundStyle(.white)
