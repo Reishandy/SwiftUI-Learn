@@ -20,6 +20,7 @@ struct ContentView: View {
             FirstScreen()
             DiceScreen()
             PickAPalScreen()
+            DataScreen()
         }
         .background(Gradient(colors: gradientColors))
         .tabViewStyle(.page)
