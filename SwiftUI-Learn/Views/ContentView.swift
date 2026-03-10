@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import SwiftData
 
 let gradientColors: [Color] = [
     .gradientTop,
@@ -21,9 +22,11 @@ struct ContentView: View {
             DiceScreen()
             PickAPalScreen()
             DataScreen()
+            BirthdayScreen()
         }
         .background(Gradient(colors: gradientColors))
         .tabViewStyle(.page)
+        .modelContainer(for: Friend.self)
     }
 }
 
